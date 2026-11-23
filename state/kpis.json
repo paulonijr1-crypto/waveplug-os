@@ -9,6 +9,53 @@
   },
   "snapshots": [
     {
+      "date": "2026-11-23",
+      "window": "last 90 days",
+      "source": "Shopify MCP: FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout, conversion_rate SINCE -90d",
+      "sessions": 17431,
+      "cartAdditions": 865,
+      "reachedCheckout": 624,
+      "completedCheckout": 106,
+      "conversionRate": 0.00608111984395617,
+      "byMarket": [
+        { "country": "United States", "device": "mobile", "sessions": 7058, "completed": 67, "cvr": 0.009492774156984981 },
+        { "country": "United States", "device": "desktop", "sessions": 2740, "completed": 0, "cvr": 0 },
+        { "country": "United Kingdom", "device": "mobile", "sessions": 1558, "completed": 24, "cvr": 0.01540436456996149 },
+        { "country": "Brazil", "device": "desktop", "sessions": 990, "completed": 0, "cvr": 0 },
+        { "country": "Colombia", "device": "desktop", "sessions": 500, "completed": 0, "cvr": 0 },
+        { "country": "South Africa", "device": "mobile", "sessions": 337, "completed": 0, "cvr": 0 },
+        { "country": "Ecuador", "device": "desktop", "sessions": 301, "completed": 0, "cvr": 0 },
+        { "country": "France", "device": "mobile", "sessions": 242, "completed": 1, "cvr": 0.004132231404958678 },
+        { "country": "Canada", "device": "mobile", "sessions": 230, "completed": 2, "cvr": 0.008695652173913044 },
+        { "country": "United Kingdom", "device": "desktop", "sessions": 229, "completed": 1, "cvr": 0.004366812227074236 },
+        { "country": "Netherlands", "device": "mobile", "sessions": 186, "completed": 4, "cvr": 0.021505376344086023 },
+        { "country": "Brazil", "device": "mobile", "sessions": 168, "completed": 0, "cvr": 0 }
+      ],
+      "note": "Checkout completion fell a second straight week, 106/624 = 16.99%, down from 17.55% last week and 17.96% four weeks ago. Small counts, but this is now two weeks of decline after four weeks of rises, worth watching rather than filing as a one off dip. Sessions up 3.3% (16,877 to 17,431), overall CVR flat (0.61% to 0.61%). US mobile CVR 0.95% (was 0.95%), UK mobile 1.54% (was 1.62%), both slipped or held roughly together, gap narrowed slightly to 1.6x from 1.7x on small counts, not called as a trend. LatAm desktop zero conversion block (Brazil+Colombia+Ecuador) held flat at 1,791 sessions (was 1,787), second week without growth after it shrank the week before. South Africa mobile kept climbing, 323 to 337, fourth straight week of growth, still 0 conversions ever. Canada mobile conversions dropped from 3 to 2 despite more sessions (211 to 230).",
+      "returningCustomers": { "returning": 85, "total": 482, "rate": 0.17634854771784234, "window": "last 365 days" },
+      "klaviyoFlows90d": {
+        "_comment": "Klaviyo get_flow_report, conversion metric TEdekd (Placed Order), last_90_days, grouped by flow_name, flow_aggregation totals",
+        "totalConversionValue": 314.36,
+        "rows": [
+          { "flow": "AskTimmy | Welcome Flow", "recipients": 622, "deliveryRate": 0.9759, "openRate": 0.2867, "clickRate": 0.0412, "conversions": 6, "conversionValue": 292.37 },
+          { "flow": "AskTimmy | Abandoned Checkout", "recipients": 256, "deliveryRate": 0.9297, "openRate": 0.2395, "clickRate": 0.0252, "conversions": 0, "conversionValue": 0 },
+          { "flow": "AskTimmy | Customer Winback Flow", "recipients": 256, "deliveryRate": 0.957, "openRate": 0.298, "clickRate": 0.0245, "conversions": 1, "conversionValue": 21.99 },
+          { "flow": "AskTimmy | Customer Thank You", "recipients": 79, "deliveryRate": 0.9873, "openRate": 0.3974, "clickRate": 0.0513, "conversions": 0, "conversionValue": 0 },
+          { "flow": "AskTimmy | Post Purchase Flow", "recipients": 286, "deliveryRate": 0.958, "openRate": 0.3066, "clickRate": 0.0109, "conversions": 0, "conversionValue": 0 },
+          { "flow": "AskTimmy | Browse Abandonment", "recipients": 42, "deliveryRate": 0.9762, "openRate": 0.4146, "clickRate": 0.0244, "conversions": 0, "conversionValue": 0 },
+          { "flow": "Upsell · the other half (Butter or Pomade only, day 10)", "recipients": 54, "deliveryRate": 1, "openRate": 0.4074, "clickRate": 0.037, "conversions": 0, "conversionValue": 0 },
+          { "flow": "Welcome Series - Customer v. Non-Customer", "recipients": 12, "deliveryRate": 1, "openRate": 0.3333, "clickRate": 0, "conversions": 0, "conversionValue": 0, "note": "draft status, not live" }
+        ],
+        "note": "Total flow revenue £314.36, identical to the penny to last week. Recipient counts moved in every flow (more people entering, mostly Welcome Flow 531 to 622) but conversions and value did not change anywhere: same 6 Welcome Flow conversions, same 1 Winback conversion, same £0 everywhere else. Second straight week with zero new flow conversions across all of Klaviyo. Post Purchase delivery rate 95.8% and Abandoned Checkout 92.97% both still under the 97% deliverability gate target from docs/OCTOBER-LAUNCH.md, unchanged for weeks."
+      },
+      "monthlySalesTimeseries365d": {
+        "note": "Full months only are comparable across readings. Aug/Sep/Oct closed: £1,990.13 / £2,292.23 / £3,313.98 gross, all unchanged from last week. November MTD (day 23 of 30): 37 orders, £2,058.60 gross, AOV £53.73, up from day 16's 27 orders / £1,365.44 / AOV £48.44. Days 17 to 23 alone added £693.16, a pace of about £99/day, holding close to the prior week's ~£103/day rather than reverting to the weak ~£67/day start. Projected at the day 1 to 23 average (£89.50/day) the month lands near £2,685, below October's £3,314 spike but above September."
+      },
+      "topProducts365d": {
+        "note": "Elite Starter Pack still 121 orders (unchanged from last week) but gross rose from £14,515.26 to £14,613.48, a £98.22 increase with no new order counted. Reads as an edit to an existing order (upsell, partial refund reversal, or similar) rather than a new sale, flagging as a data curiosity, not a finding."
+      }
+    },
+    {
       "date": "2026-11-16",
       "window": "last 90 days",
       "source": "Shopify MCP: FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout, conversion_rate SINCE -90d",
