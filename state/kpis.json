@@ -9,6 +9,53 @@
   },
   "snapshots": [
     {
+      "date": "2026-11-30",
+      "window": "last 90 days",
+      "source": "Shopify MCP: FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout, conversion_rate SINCE -90d",
+      "sessions": 18016,
+      "cartAdditions": 900,
+      "reachedCheckout": 666,
+      "completedCheckout": 120,
+      "conversionRate": 0.0066607460035523975,
+      "byMarket": [
+        { "country": "United States", "device": "mobile", "sessions": 7431, "completed": 72, "cvr": 0.009689140088817117 },
+        { "country": "United States", "device": "desktop", "sessions": 2780, "completed": 0, "cvr": 0 },
+        { "country": "United Kingdom", "device": "mobile", "sessions": 1629, "completed": 30, "cvr": 0.01841620626151013 },
+        { "country": "Brazil", "device": "desktop", "sessions": 991, "completed": 0, "cvr": 0 },
+        { "country": "Colombia", "device": "desktop", "sessions": 500, "completed": 0, "cvr": 0 },
+        { "country": "South Africa", "device": "mobile", "sessions": 347, "completed": 0, "cvr": 0 },
+        { "country": "Ecuador", "device": "desktop", "sessions": 301, "completed": 0, "cvr": 0 },
+        { "country": "France", "device": "mobile", "sessions": 250, "completed": 1, "cvr": 0.004 },
+        { "country": "Canada", "device": "mobile", "sessions": 249, "completed": 4, "cvr": 0.01606425702811245 },
+        { "country": "United Kingdom", "device": "desktop", "sessions": 246, "completed": 2, "cvr": 0.008130081300813009 },
+        { "country": "Netherlands", "device": "mobile", "sessions": 179, "completed": 4, "cvr": 0.0223463687150838 },
+        { "country": "Brazil", "device": "mobile", "sessions": 173, "completed": 0, "cvr": 0 }
+      ],
+      "note": "Checkout completion rose to 120/666 = 18.02%, the highest reading in this tracked series, breaking two straight weeks of decline (17.96% peak four weeks ago, then 17.55%, then 16.99%, now 18.02%). Small counts still, not claimed as a trend, and still miles under the 45% healthy floor. Nothing shipped this week so this is unexplained, not credited. Overall CVR rose to 0.666% (was 0.61%). Sessions up 3.4% (17,431 to 18,016). US mobile CVR 0.97% (was 0.95%), UK mobile 1.84% (was 1.54%), both up, gap held around 1.9x. LatAm desktop zero conversion block (Brazil+Colombia+Ecuador) basically flat at 1,792 sessions (was 1,791), still 0 conversions ever, Venezuela no longer appears in the top 12 breakdown this week so could not be measured directly this run. South Africa mobile sessions 337 to 347, still 0 conversions ever. Canada mobile conversions doubled (2 to 4) on slightly more sessions (230 to 249).",
+      "returningCustomers": { "returning": 87, "total": 492, "rate": 0.17682926829268292, "window": "last 365 days" },
+      "klaviyoFlows90d": {
+        "_comment": "Klaviyo get_flow_report, conversion metric TEdekd (Placed Order), last_90_days, grouped by flow_name, flow_aggregation totals",
+        "totalConversionValue": 318.86,
+        "rows": [
+          { "flow": "AskTimmy | Welcome Flow", "recipients": 703, "deliveryRate": 0.9772, "openRate": 0.2678, "clickRate": 0.0364, "conversions": 6, "conversionValue": 292.37 },
+          { "flow": "AskTimmy | Abandoned Checkout", "recipients": 269, "deliveryRate": 0.9368, "openRate": 0.2619, "clickRate": 0.0159, "conversions": 0, "conversionValue": 0 },
+          { "flow": "AskTimmy | Customer Winback Flow", "recipients": 246, "deliveryRate": 0.9593, "openRate": 0.2924, "clickRate": 0.0212, "conversions": 1, "conversionValue": 21.99 },
+          { "flow": "AskTimmy | Customer Thank You", "recipients": 89, "deliveryRate": 0.9888, "openRate": 0.4432, "clickRate": 0.0682, "conversions": 0, "conversionValue": 0 },
+          { "flow": "AskTimmy | Post Purchase Flow", "recipients": 283, "deliveryRate": 0.9647, "openRate": 0.337, "clickRate": 0.011, "conversions": 1, "conversionValue": 4.5 },
+          { "flow": "AskTimmy | Browse Abandonment", "recipients": 34, "deliveryRate": 0.9706, "openRate": 0.4848, "clickRate": 0.0303, "conversions": 0, "conversionValue": 0 },
+          { "flow": "Upsell · the other half (Butter or Pomade only, day 10)", "recipients": 61, "deliveryRate": 1, "openRate": 0.4262, "clickRate": 0.0328, "conversions": 0, "conversionValue": 0 },
+          { "flow": "Welcome Series - Customer v. Non-Customer", "recipients": 8, "deliveryRate": 1, "openRate": 0.5, "clickRate": 0, "conversions": 0, "conversionValue": 0, "note": "draft status, not live" }
+        ],
+        "note": "Total flow revenue £318.86, up from £314.36 last week. The entire movement is one new conversion, the Post Purchase Flow's first conversion ever recorded (1 off 283 recipients, £4.50). Welcome Flow (6 conversions) and Winback (1 conversion) unchanged. Abandoned Checkout delivery rate still 93.68%, under the 97% deliverability gate target in docs/OCTOBER-LAUNCH.md, unchanged for weeks."
+      },
+      "monthlySalesTimeseries365d": {
+        "note": "Aug/Sep/Oct closed and unchanged: £1,990.13 / £2,292.23 / £3,313.98 gross. November through today (day 30, month not yet closed): 56 orders, £3,633.30 gross, AOV £58.38. That is the second highest monthly gross in the trailing 13 months after Feb 2026 (£4,190.70), and 9.6% above October. 3-month gross run rate held at £2,532/mo (Aug/Sep/Oct, the convention of using full closed months only) since November has not technically closed yet, but next week's reading will fold in a strong month and should move the run rate up materially if it holds."
+      },
+      "topProducts365d": {
+        "note": "Elite Starter Pack moved for the first time in several weeks: 121 to 124 orders, gross £15,069.08. Blank-title catalog row persists (£1,235.50, 36 orders, 365d), still a data quality curiosity, not investigated further."
+      }
+    },
+    {
       "date": "2026-11-23",
       "window": "last 90 days",
       "source": "Shopify MCP: FROM sessions SHOW sessions, sessions_with_cart_additions, sessions_that_reached_checkout, sessions_that_completed_checkout, conversion_rate SINCE -90d",
